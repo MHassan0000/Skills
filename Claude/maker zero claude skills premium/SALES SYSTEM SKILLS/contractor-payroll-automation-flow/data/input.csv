@@ -1,0 +1,6 @@
+name,email,pay_type,hourly_rate,hours_this_period,monthly_salary,projects
+Alice Chen,alice@example.com,hourly,45,82.5,0,[]
+Bob Martinez,bob@example.com,project,0,0,0,"[{""name"": ""Landing Page Redesign"", ""budget"": 1200.00}, {""name"": ""SEO Audit"", ""budget"": 450.00}]"
+Carol Singh,carol@example.com,flat,0,0,3500,[]
+David Kim,david@example.com,hourly,60,40,0,[]
+Elena Rossi,elena@example.com,project,0,0,0,"[{""name"": ""Social Media Pack"", ""budget"": 800.00}]"

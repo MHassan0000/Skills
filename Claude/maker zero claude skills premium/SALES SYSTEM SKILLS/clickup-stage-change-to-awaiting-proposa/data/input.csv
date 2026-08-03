@@ -1,0 +1,4 @@
+task_id,lead_email,lead_first_name,source_platform
+abc123xyz,jane.smith@example.com,Smith,1
+def456uvw,mike.jones@example.com,Jones,2
+ghi789rst,sarah.chen@example.com,Chen,1

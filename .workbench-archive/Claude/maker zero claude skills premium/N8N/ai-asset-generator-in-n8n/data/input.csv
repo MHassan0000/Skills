@@ -1,0 +1,5 @@
+job_id,asset_type,prompt,reference_image,size
+job001,logo,"Minimal logo for a specialty coffee brand called Ember Roast, dark background, warm orange glow",,1024x1024
+job002,style_guide,"Brand style guide for a B2B SaaS startup called Stackly — blues, clean sans-serif, professional",,1024x1024
+job003,gradient,"Mesh gradient background for a landing page, sunset tones (coral, amber, lavender), no text",,1536x1024
+job004,edit,"Add a subtle warm glow around the edges and slightly increase contrast",https://httpbin.org/image/png,1024x1024

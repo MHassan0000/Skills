@@ -1,5 +1,0 @@
-paymentStatus,emailAddress,amount,companyName,firstName,lastName,commissionSalesperson
-true,sarah@acmecorp.com,5000,Acme Corp,Sarah,Jackson,Peter
-true,mike@bluewave.io,3500,Blue Wave Digital,Mike,Torres,Amanda
-true,jessica@northstar.co,7200,NorthStar Logistics,Jessica,Huang,Peter
-false,test@example.com,100,Test Co,Test,User,Nobody

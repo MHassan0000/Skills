@@ -1,6 +1,0 @@
-date,tool_call_id,action
-2026-07-10,call_abc001,get_availability
-2026-07-11,call_abc002,get_availability
-2026-07-10T14:00:00,call_abc003,book_event
-2026-07-15T09:30:00,call_abc004,book_event
-2026-07-16,call_abc005,get_availability

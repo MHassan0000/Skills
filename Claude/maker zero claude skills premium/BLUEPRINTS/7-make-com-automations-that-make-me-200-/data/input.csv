@@ -1,7 +1,0 @@
-name,email,role,clickup_task_id,task_name,stripe_customer_id,invoice_amount_usd,pay_currency,wise_account_id,invoice_reference,harvest_user_id,rate_usd,hours,trial_outcome
-Jane Smith,jane@acme.com,Content Writer,,,,,,,,101,45,32.5,pass
-Carlos Mendez,carlos@freelance.io,Video Editor,,,,,,,,102,55,18,pass
-Priya Patel,priya@studiopm.com,Project Manager,TASK-001,Brand Redesign Project,cus_PriyaABC123,2400,CAD,wise-account-567,Invoice INV-2024-011,,,,
-Alex Rivera,alex@devwork.com,Developer,TASK-002,API Integration Sprint,cus_AlexDEF456,1850,USD,wise-account-890,Invoice INV-2024-012,,,,
-Morgan Lee,morgan@content.co,Copywriter,,,,,,,,,,,
-Sophie Turner,sophie@agency.com,SEO Strategist,TASK-003,Q4 Content Campaign,cus_SophieGHI789,3100,GBP,wise-account-321,Invoice INV-2024-013,,,,

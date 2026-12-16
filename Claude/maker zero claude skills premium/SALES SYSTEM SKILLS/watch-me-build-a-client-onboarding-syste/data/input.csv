@@ -1,6 +1,0 @@
-stripe_customer_id,email,name,first_name,plan_name,subscription_id,status,clickup_dashboard_id,clickup_dashboard_url
-cus_ABC123456,sarah.chen@acmecorp.com,Sarah Chen,Sarah,Pro Monthly,sub_XYZ789,,,
-cus_DEF789012,james.okafor@deltatech.io,James Okafor,James,Pro Monthly,sub_QRS456,,,
-cus_GHI345678,priya.sharma@novabuild.co,Priya Sharma,Priya,Starter Annual,sub_LMN123,,,
-cus_JKL901234,mike.torres@frontlineops.com,Mike Torres,Mike,Pro Monthly,sub_WXY321,,,
-cus_MNO567890,anna.lindqvist@klarbrand.se,Anna Lindqvist,Anna,Pro Annual,sub_BCD654,,,

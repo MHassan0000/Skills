@@ -1,0 +1,17 @@
+{
+  "name": "workbench",
+  "version": "1.0.0",
+  "description": "A curated library of engineering, design, product, growth, documentation, and knowledge skills.",
+  "author": { "name": "MHassan0000" },
+  "homepage": "https://github.com/MHassan0000/Skills",
+  "repository": "https://github.com/MHassan0000/Skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Skills Workbench",
+    "shortDescription": "Reusable workflows for software projects",
+    "category": "Development",
+    "brandColor": "#397062",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

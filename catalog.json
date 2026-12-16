@@ -1,0 +1,1032 @@
+{
+  "legacy_revision": "a4404a75dc81d6b7e58c5906b6aaffbcb5e84747",
+  "upstreams": {
+    "pstack": {
+      "url": "https://github.com/cursor/plugins",
+      "revision": "14cbf90e1d08dea23b764167d86db02974ec17b3",
+      "version": "0.15.51"
+    },
+    "gstack": {
+      "url": "https://github.com/garrytan/gstack",
+      "revision": "694b1771f249b2a0777e42cd5afa33276bb21118",
+      "version": "1.111.7.0"
+    }
+  },
+  "groups": {
+    "engineering": "Architecture, implementation, testing, and operations",
+    "design": "Interfaces, accessibility, motion, and visual craft",
+    "product": "Discovery, experimentation, prioritization, and operations",
+    "growth": "Positioning, acquisition, conversion, and analytics",
+    "docs": "Technical writing, changelogs, and communication",
+    "knowledge": "Project memory, research, and session handoffs"
+  },
+  "sources": {
+    "pocock": {
+      "title": "Matt Pocock",
+      "url": "https://github.com/mattpocock/skills",
+      "license": "MIT",
+      "license_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "anthropic": {
+      "title": "Anthropic",
+      "url": "https://github.com/anthropics/skills",
+      "license": "Apache-2.0"
+    },
+    "ecc": {
+      "title": "ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "license": "MIT",
+      "license_revision": "bf100d562a6643406a67a0ec3c63a6b68058112f"
+    },
+    "superpowers": {
+      "title": "Superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "license_revision": "522986dabe61efd8bee711a6ffe30df679cf6195"
+    },
+    "claude-skills": {
+      "title": "Claude Skills",
+      "url": "https://github.com/alirezarezvani/claude-skills",
+      "license": "MIT",
+      "license_revision": "40b19f35dbeb989f87fae219f700cbc7af635a61"
+    },
+    "open-design": {
+      "title": "Open Design",
+      "url": "https://github.com/nexu-io/open-design",
+      "license": "Per-skill",
+      "license_revision": "b7b1fc18b5e15c70f8fc50b183a04c4325bcea8b"
+    },
+    "marketing": {
+      "title": "Marketing Skills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT",
+      "license_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "workbench": {
+      "title": "Skills Workbench",
+      "url": "https://github.com/MHassan0000/Skills"
+    },
+    "obsidian": {
+      "title": "Obsidian",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "license": "MIT",
+      "license_revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
+    }
+  },
+  "starter": [
+    "ask-matt",
+    "code-review",
+    "codebase-design",
+    "diagnosing-bugs",
+    "domain-modeling",
+    "grill-me",
+    "grill-with-docs",
+    "grilling",
+    "handoff",
+    "implement",
+    "implement-spec",
+    "improve-codebase-architecture",
+    "json-canvas",
+    "obsidian-bases",
+    "obsidian-markdown",
+    "obsidian-project-memory",
+    "pr",
+    "prototype",
+    "research",
+    "retro",
+    "setup-matt-pocock-skills",
+    "tdd",
+    "teach",
+    "to-questionnaire",
+    "to-spec",
+    "to-tickets",
+    "triage",
+    "wait-what",
+    "wayfinder",
+    "wizard",
+    "writing-for-agents"
+  ],
+  "skills": {
+    "ab-testing": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/ab-testing",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "accessibility": {
+      "group": "design",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/accessibility/SKILL.md"
+    },
+    "ad-creative": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/ad-creative",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "ads": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/ads",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "agile-product-owner": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/product-team/agile-product-owner/skills/agile-product-owner/SKILL.md"
+    },
+    "algorithmic-art": {
+      "group": "design",
+      "source": "anthropic",
+      "legacy_path": "Claude/Anthropic/algorithmic-art/SKILL.md"
+    },
+    "analytics": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/analytics",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "android-clean-architecture": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/android-clean-architecture/SKILL.md"
+    },
+    "angular-developer": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/angular-developer/SKILL.md"
+    },
+    "api-design": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/api-design/SKILL.md"
+    },
+    "api-test-suite-builder": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/skills/api-test-suite-builder/SKILL.md"
+    },
+    "apple-hig": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/apple-hig/SKILL.md"
+    },
+    "architecture-decision-records": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/architecture-decision-records/SKILL.md"
+    },
+    "ask-matt": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/ask-matt",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "aso": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/aso",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "bun-runtime": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/bun-runtime/SKILL.md"
+    },
+    "canvas-design": {
+      "group": "design",
+      "source": "anthropic",
+      "legacy_path": "Claude/Anthropic/canvas-design/SKILL.md"
+    },
+    "capacity-planner": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/business-operations/skills/capacity-planner/SKILL.md"
+    },
+    "changelog-generator": {
+      "group": "docs",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/skills/changelog-generator/SKILL.md"
+    },
+    "churn-prevention": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/churn-prevention",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "ci-cd-pipeline-builder": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/skills/ci-cd-pipeline-builder/SKILL.md"
+    },
+    "clickhouse-io": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/clickhouse-io/SKILL.md"
+    },
+    "code-review": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/code-review",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "codebase-design": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/codebase-design",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "color-expert": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/color-expert/SKILL.md"
+    },
+    "competitive-teardown": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/product-team/skills/competitive-teardown/SKILL.md"
+    },
+    "competitors": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/competitors",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "compose-multiplatform-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/compose-multiplatform-patterns/SKILL.md"
+    },
+    "content-strategy": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/content-strategy",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "context-budget": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/context-budget/SKILL.md"
+    },
+    "contract-first": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/contract-first/SKILL.md"
+    },
+    "copy-editing": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/copy-editing",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "copywriting": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/copywriting",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "cro": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/cro",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "customer-success-manager": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/business-growth/skills/customer-success-manager/SKILL.md"
+    },
+    "d3-visualization": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/d3-visualization/SKILL.md"
+    },
+    "data-quality-auditor": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/data-quality-auditor/skills/data-quality-auditor/SKILL.md"
+    },
+    "database-migrations": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/database-migrations/SKILL.md"
+    },
+    "deep-work": {
+      "group": "knowledge",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/productivity/deep-work/skills/deep-work/SKILL.md"
+    },
+    "deployment-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/deployment-patterns/SKILL.md"
+    },
+    "design-brief": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/design-brief/SKILL.md"
+    },
+    "design-md": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/design-md/SKILL.md"
+    },
+    "design-review": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/design-review/SKILL.md"
+    },
+    "design-system": {
+      "group": "design",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/design-system/SKILL.md"
+    },
+    "diagnosing-bugs": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/diagnosing-bugs",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "django-celery": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/django-celery/SKILL.md"
+    },
+    "django-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/django-patterns/SKILL.md"
+    },
+    "docker-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/docker-patterns/SKILL.md"
+    },
+    "documentation-lookup": {
+      "group": "knowledge",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/documentation-lookup/SKILL.md"
+    },
+    "domain-modeling": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/domain-modeling",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "dotnet-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/dotnet-patterns/SKILL.md"
+    },
+    "e2e-testing": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/e2e-testing/SKILL.md"
+    },
+    "emails": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/emails",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "emilkowalski-motion": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/emilkowalski-motion/SKILL.md"
+    },
+    "error-handling": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/error-handling/SKILL.md"
+    },
+    "eval-harness": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/eval-harness/SKILL.md"
+    },
+    "experiment-designer": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/product-team/skills/experiment-designer/SKILL.md"
+    },
+    "fastapi-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/fastapi-patterns/SKILL.md"
+    },
+    "feature-flags-architect": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/skills/feature-flags-architect/SKILL.md"
+    },
+    "flutter-dart-code-review": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/flutter-dart-code-review/SKILL.md"
+    },
+    "frontend-design": {
+      "group": "design",
+      "source": "anthropic",
+      "legacy_path": "Claude/Anthropic/frontend-design/SKILL.md"
+    },
+    "golang-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/golang-patterns/SKILL.md"
+    },
+    "golang-testing": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/golang-testing/SKILL.md"
+    },
+    "grill-me": {
+      "group": "product",
+      "source": "pocock",
+      "upstream_path": "skills/productivity/grill-me",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "grill-with-docs": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/grill-with-docs",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "grilling": {
+      "group": "product",
+      "source": "pocock",
+      "upstream_path": "skills/productivity/grilling",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "gsap-core": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/gsap-core/SKILL.md"
+    },
+    "gsap-performance": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/gsap-performance/SKILL.md"
+    },
+    "gsap-react": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/gsap-react/SKILL.md"
+    },
+    "gsap-scrolltrigger": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/gsap-scrolltrigger/SKILL.md"
+    },
+    "hand-drawn-diagrams": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/hand-drawn-diagrams/SKILL.md"
+    },
+    "handoff": {
+      "group": "knowledge",
+      "source": "pocock",
+      "upstream_path": "skills/productivity/handoff",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "helm-chart-builder": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/helm-chart-builder/skills/helm-chart-builder/SKILL.md"
+    },
+    "hexagonal-architecture": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/hexagonal-architecture/SKILL.md"
+    },
+    "impeccable-design-polish": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/impeccable-design-polish/SKILL.md"
+    },
+    "implement": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/implement",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "implement-spec": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/implement-spec",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "improve-codebase-architecture": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/improve-codebase-architecture",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "inbox-triage": {
+      "group": "knowledge",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/productivity/email/skills/inbox-triage/SKILL.md"
+    },
+    "incident-commander": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering-team/skills/incident-commander/SKILL.md"
+    },
+    "internal-comms": {
+      "group": "docs",
+      "source": "anthropic",
+      "legacy_path": "Claude/Anthropic/internal-comms/SKILL.md"
+    },
+    "iterative-retrieval": {
+      "group": "knowledge",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/iterative-retrieval/SKILL.md"
+    },
+    "java-coding-standards": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/java-coding-standards/SKILL.md"
+    },
+    "jpa-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/jpa-patterns/SKILL.md"
+    },
+    "json-canvas": {
+      "group": "knowledge",
+      "source": "obsidian",
+      "upstream_path": "plugins/obsidian/skills/json-canvas",
+      "upstream_revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
+    },
+    "kotlin-coroutines-flows": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/kotlin-coroutines-flows/SKILL.md"
+    },
+    "kotlin-ktor-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/kotlin-ktor-patterns/SKILL.md"
+    },
+    "kubernetes-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/kubernetes-patterns/SKILL.md"
+    },
+    "laravel-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/laravel-patterns/SKILL.md"
+    },
+    "latency-critical-systems": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/latency-critical-systems/SKILL.md"
+    },
+    "launch": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/launch",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "llm-cost-optimizer": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/llm-cost-optimizer/skills/llm-cost-optimizer/SKILL.md"
+    },
+    "marketing-psychology": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/marketing-psychology",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "mcp-builder": {
+      "group": "engineering",
+      "source": "anthropic",
+      "legacy_path": "Claude/Anthropic/mcp-builder/SKILL.md"
+    },
+    "meeting-analyzer": {
+      "group": "docs",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/project-management/skills/meeting-analyzer/SKILL.md"
+    },
+    "monorepo-navigator": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/skills/monorepo-navigator/SKILL.md"
+    },
+    "motion-foundations": {
+      "group": "design",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/motion-foundations/SKILL.md"
+    },
+    "mysql-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/mysql-patterns/SKILL.md"
+    },
+    "nestjs-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/nestjs-patterns/SKILL.md"
+    },
+    "nextjs-turbopack": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/nextjs-turbopack/SKILL.md"
+    },
+    "nuxt4-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/nuxt4-patterns/SKILL.md"
+    },
+    "observability-designer": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/skills/observability-designer/SKILL.md"
+    },
+    "obsidian-bases": {
+      "group": "knowledge",
+      "source": "obsidian",
+      "upstream_path": "plugins/obsidian/skills/obsidian-bases",
+      "upstream_revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
+    },
+    "obsidian-cli": {
+      "group": "knowledge",
+      "source": "obsidian",
+      "upstream_path": "plugins/obsidian/skills/obsidian-cli",
+      "upstream_revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
+    },
+    "obsidian-markdown": {
+      "group": "knowledge",
+      "source": "obsidian",
+      "upstream_path": "plugins/obsidian/skills/obsidian-markdown",
+      "upstream_revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
+    },
+    "obsidian-project-memory": {
+      "group": "knowledge",
+      "source": "workbench",
+      "inspiration": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+    },
+    "onboarding": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/onboarding",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "paywalls": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/paywalls",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "performance-profiler": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/skills/performance-profiler/SKILL.md"
+    },
+    "postgres-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/postgres-patterns/SKILL.md"
+    },
+    "pr": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/pr",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "pricing": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/pricing",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "prisma-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/prisma-patterns/SKILL.md"
+    },
+    "process-mapper": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/business-operations/skills/process-mapper/SKILL.md"
+    },
+    "product-analytics": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/product-team/skills/product-analytics/SKILL.md"
+    },
+    "product-discovery": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/product-team/skills/product-discovery/SKILL.md"
+    },
+    "product-manager-toolkit": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/product-team/skills/product-manager-toolkit/SKILL.md"
+    },
+    "product-marketing": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/product-marketing",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "product-strategist": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/product-team/skills/product-strategist/SKILL.md"
+    },
+    "programmatic-seo": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/programmatic-seo",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "prototype": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/prototype",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "python-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/python-patterns/SKILL.md"
+    },
+    "python-testing": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/python-testing/SKILL.md"
+    },
+    "rag-architect": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/skills/rag-architect/SKILL.md"
+    },
+    "react-native-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/react-native-patterns/SKILL.md"
+    },
+    "receiving-code-review": {
+      "group": "engineering",
+      "source": "superpowers",
+      "legacy_path": "Claude/obra superpower skills/receiving-code-review/SKILL.md"
+    },
+    "redis-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/redis-patterns/SKILL.md"
+    },
+    "referrals": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/referrals",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "research": {
+      "group": "knowledge",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/research",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "retro": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/retro",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "revenue-operations": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/business-growth/skills/revenue-operations/SKILL.md"
+    },
+    "roadmap-communicator": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/product-team/skills/roadmap-communicator/SKILL.md"
+    },
+    "runbook-generator": {
+      "group": "docs",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/skills/runbook-generator/SKILL.md"
+    },
+    "rust-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/rust-patterns/SKILL.md"
+    },
+    "rust-testing": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/rust-testing/SKILL.md"
+    },
+    "schema": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/schema",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "seo-audit": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/seo-audit",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "setup-matt-pocock-skills": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/setup-matt-pocock-skills",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "shadcn-ui": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/shadcn-ui/SKILL.md"
+    },
+    "shader-dev": {
+      "group": "design",
+      "source": "open-design",
+      "legacy_path": "Claude/nexu open design skills/skills/shader-dev/SKILL.md"
+    },
+    "signup": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/signup",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "site-architecture": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/site-architecture",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "slack-gif-creator": {
+      "group": "design",
+      "source": "anthropic",
+      "legacy_path": "Claude/Anthropic/slack-gif-creator/SKILL.md"
+    },
+    "slo-architect": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/skills/slo-architect/SKILL.md"
+    },
+    "snowflake-development": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering-team/snowflake-development/skills/snowflake-development/SKILL.md"
+    },
+    "social": {
+      "group": "growth",
+      "source": "marketing",
+      "upstream_path": "skills/social",
+      "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "springboot-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/springboot-patterns/SKILL.md"
+    },
+    "stripe-integration-expert": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering-team/skills/stripe-integration-expert/SKILL.md"
+    },
+    "swift-actor-persistence": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/swift-actor-persistence/SKILL.md"
+    },
+    "swift-concurrency-6-2": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/swift-concurrency-6-2/SKILL.md"
+    },
+    "swiftui-patterns": {
+      "group": "design",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/swiftui-patterns/SKILL.md"
+    },
+    "tdd": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/tdd",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "teach": {
+      "group": "knowledge",
+      "source": "pocock",
+      "upstream_path": "skills/productivity/teach",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "team-communications": {
+      "group": "docs",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/project-management/skills/team-communications/SKILL.md"
+    },
+    "terraform-patterns": {
+      "group": "engineering",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/engineering/terraform-patterns/skills/terraform-patterns/SKILL.md"
+    },
+    "theme-factory": {
+      "group": "design",
+      "source": "anthropic",
+      "legacy_path": "Claude/Anthropic/theme-factory/SKILL.md"
+    },
+    "to-questionnaire": {
+      "group": "product",
+      "source": "pocock",
+      "upstream_path": "skills/productivity/to-questionnaire",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "to-spec": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/to-spec",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "to-tickets": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/to-tickets",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "triage": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/triage",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "using-git-worktrees": {
+      "group": "engineering",
+      "source": "superpowers",
+      "legacy_path": "Claude/obra superpower skills/using-git-worktrees/SKILL.md"
+    },
+    "ux-researcher-designer": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/product-team/skills/ux-researcher-designer/SKILL.md"
+    },
+    "vendor-management": {
+      "group": "product",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/business-operations/skills/vendor-management/SKILL.md"
+    },
+    "verification-before-completion": {
+      "group": "engineering",
+      "source": "superpowers",
+      "legacy_path": "Claude/obra superpower skills/verification-before-completion/SKILL.md"
+    },
+    "vite-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/vite-patterns/SKILL.md"
+    },
+    "vue-patterns": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/vue-patterns/SKILL.md"
+    },
+    "wait-what": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/productivity/wait-what",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "wayfinder": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/wayfinder",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "webapp-testing": {
+      "group": "engineering",
+      "source": "anthropic",
+      "legacy_path": "Claude/Anthropic/webapp-testing/SKILL.md"
+    },
+    "weekly-review": {
+      "group": "knowledge",
+      "source": "claude-skills",
+      "legacy_path": "Claude/claude-skills/productivity/weekly-review/skills/weekly-review/SKILL.md"
+    },
+    "windows-desktop-e2e": {
+      "group": "engineering",
+      "source": "ecc",
+      "legacy_path": "Claude/Affaan skills repo/skills/windows-desktop-e2e/SKILL.md"
+    },
+    "wizard": {
+      "group": "engineering",
+      "source": "pocock",
+      "upstream_path": "skills/engineering/wizard",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "writing-for-agents": {
+      "group": "docs",
+      "source": "pocock",
+      "upstream_path": "skills/productivity/writing-for-agents",
+      "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    }
+  }
+}

@@ -1,9 +1,0 @@
-date_sent,invoice_id,amount,client_name,project,client_email,due_date,status
-2026-06-24,INV-001,2500.00,Sarah,Website redesign,sarah@acmecorp.com,2026-07-01,Overdue
-2026-06-17,INV-002,1800.00,James,SEO audit,james@brightmedia.io,2026-06-24,Overdue
-2026-06-10,INV-003,4200.00,Priya,Automation build,priya@techflow.co,2026-06-17,Overdue
-2026-06-03,INV-004,950.00,Marcus,Copywriting,marcus@brandlab.com,2026-06-10,Overdue
-2026-05-27,INV-005,3100.00,Chen,Paid consulting,chen@scalex.ai,2026-06-03,Overdue
-2026-05-20,INV-006,1250.00,Anika,Logo design,anika@startupco.com,2026-05-27,Overdue
-2026-06-28,INV-007,5000.00,Tom,Integration work,tom@devops.ltd,2026-07-05,Paid
-2026-06-30,INV-008,750.00,Lisa,Blog content,lisa@contentfarm.io,2026-07-07,Pending

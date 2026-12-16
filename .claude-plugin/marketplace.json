@@ -1,0 +1,17 @@
+{
+  "name": "hassan-skills",
+  "owner": { "name": "MHassan0000" },
+  "metadata": { "description": "Reusable project skills and engineering workflows." },
+  "plugins": [
+    {
+      "name": "workbench",
+      "source": "./plugins/workbench",
+      "description": "Engineering, design, product, growth, documentation, and knowledge skills."
+    },
+    {
+      "name": "pstack",
+      "source": "./plugins/pstack",
+      "description": "Lauren Tan's pstack workflows for design, implementation, and verification."
+    }
+  ]
+}

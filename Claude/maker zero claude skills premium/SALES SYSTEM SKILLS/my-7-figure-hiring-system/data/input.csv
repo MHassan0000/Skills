@@ -1,4 +1,0 @@
-token,submitted_at,first_name,last_name,email,loom_url,sold_5k,clickup_task_id,status
-abc123xyz,2024-03-15T10:23:44Z,Sarah,Johnson,sarah.johnson@gmail.com,https://www.loom.com/share/abc123,True,,
-def456uvw,2024-03-16T14:05:12Z,Marcus,Chen,m.chen@outlook.com,https://www.loom.com/share/def456,False,,
-ghi789rst,2024-03-17T09:11:30Z,Priya,Patel,priya.patel@yahoo.com,https://www.loom.com/share/ghi789,True,,

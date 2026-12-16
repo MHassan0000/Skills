@@ -1,6 +1,0 @@
-task_id,client_name,client_email,package_name,amount_usd,status
-abc123,Sarah Chen,sarah@designstudio.com,Brand Identity Package,2500.00,send_invoice
-def456,Marcus Webb,marcus@webbtechco.com,SEO Audit + Strategy,1200.00,send_invoice
-ghi789,Priya Nair,priya@startuphq.io,Monthly Retainer - June,3000.00,pending
-jkl012,Tom Harrington,tom@harringtonlaw.com,Website Redesign,4800.00,send_invoice
-mno345,Daniela Ortiz,daniela@ortizconsult.com,Email Automation Setup,950.00,draft

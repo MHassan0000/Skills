@@ -51,9 +51,14 @@ def check_links(path, body, allowed_root, errors):
             errors.append(f"{path.relative_to(REPO)} has an unavailable local link: {link.path}")
 
 
-def check_skills(folder, errors, standalone=False):
+def valid_description(value):
+    return isinstance(value, str) and bool(value.strip()) and len(value) <= 1024
+
+
+def check_skills(folder, errors, standalone=False, descriptions_override=None):
     descriptions = {}
     hashes = {}
+    descriptions_override = descriptions_override or {}
     entries = sorted(folder.glob("*/SKILL.md"))
     if not entries:
         errors.append(f"{folder.relative_to(REPO)} has no skill entrypoints")
@@ -64,10 +69,11 @@ def check_skills(folder, errors, standalone=False):
         if len(name) > 64 or not NAME.fullmatch(name) or fields.get("name") != name:
             errors.append(f"{label} must declare its kebab-case folder name")
         description = fields.get("description")
-        if not isinstance(description, str) or not description.strip() or len(description) > 1024:
+        display = descriptions_override.get(name, description)
+        if not isinstance(description, str) or not description.strip() or not valid_description(display):
             errors.append(f"{label} must have a description of 1–1024 characters")
         else:
-            descriptions[name] = " ".join(description.split())
+            descriptions[name] = " ".join(display.split())
 
         if standalone:
             digest = sha256(" ".join(body.split()).encode()).hexdigest()
@@ -104,17 +110,21 @@ def source_link(skill, catalog):
     source = catalog["sources"][skill["source"]]
     url = source["url"]
     if "upstream_path" in skill:
-        url += f"/tree/{skill['upstream_revision']}/{quote(skill['upstream_path'], safe='/')}"
+        url += f"/tree/{skill['upstream_revision']}"
+        if skill["upstream_path"]:
+            url += "/" + quote(skill["upstream_path"], safe="/")
     return f"[{source['title']}]({url})"
 
 
 def render(catalog, descriptions, pstack_count):
-    skills = catalog["skills"]
+    upstream = catalog.get("upstream_skills", {})
+    skills = catalog["skills"] | upstream
     counts = Counter(entry["group"] for entry in skills.values())
     labels = {group: group.capitalize() for group in catalog["groups"]}
     lines = [
         "# Skill catalog", "",
-        f"**{len(skills)} Workbench skills** · **{pstack_count} pstack skills** · [gstack](native-stacks.md)", "",
+        f"**{len(catalog['skills'])} bundled Workbench skills** · **{len(upstream)} upstream downloads**"
+        f" · **{pstack_count} pstack skills** · [gstack](native-stacks.md)", "",
         "Install a group or a specific skill with the [Workbench installer](../README.md#install-selected-skills).",
         "",
         " · ".join(f"[{label} ({counts[group]})](#{group})" for group, label in labels.items()),
@@ -125,13 +135,35 @@ def render(catalog, descriptions, pstack_count):
         for name, skill in sorted(skills.items()):
             if skill["group"] != group:
                 continue
-            description = descriptions[name]
+            description = skill["description"] if name in upstream else descriptions[name]
             if len(description) > 180:
                 description = description[:177].rsplit(" ", 1)[0] + "…"
             description = description.replace("|", r"\|")
-            path = f"../plugins/workbench/skills/{name}/SKILL.md"
+            path = skill["download_url"] if name in upstream else f"../plugins/workbench/skills/{name}/SKILL.md"
             lines.append(f"| [{name}]({path}) | {description} | {source_link(skill, catalog)} |")
     return "\n".join(lines) + "\n"
+
+
+def check_upstream_skills(catalog, workbench, pstack, errors):
+    hashes = {}
+    for name, skill in catalog.get("upstream_skills", {}).items():
+        if not NAME.fullmatch(name) or len(name) > 64 or name in workbench or name in pstack:
+            errors.append(f"Invalid or duplicate upstream skill name: {name}")
+        if skill.get("group") not in catalog["groups"] or skill.get("source") not in catalog["sources"]:
+            errors.append(f"Invalid group or source for {name}")
+        if not valid_description(skill.get("description")):
+            errors.append(f"Invalid upstream description for {name}")
+        url = urlsplit(skill.get("download_url", ""))
+        if url.scheme != "https" or not url.hostname:
+            errors.append(f"Invalid download URL for {name}")
+        for key in ("archive_sha256", "skill_sha256"):
+            if not re.fullmatch(r"[0-9a-f]{64}", skill.get(key, "")):
+                errors.append(f"Invalid {key} for {name}")
+        digest = skill.get("skill_sha256")
+        if digest:
+            if digest in hashes:
+                errors.append(f"Upstream skill {name} duplicates {hashes[digest]}")
+            hashes[digest] = name
 
 
 def main():
@@ -140,8 +172,11 @@ def main():
     args = parser.parse_args()
     catalog = load_json(REPO / "catalog.json")
     errors = []
-    workbench = check_skills(WORKBENCH, errors, standalone=True)
+    overrides = {name: entry["description"] for name, entry in catalog["skills"].items()
+                 if "description" in entry}
+    workbench = check_skills(WORKBENCH, errors, standalone=True, descriptions_override=overrides)
     pstack = check_skills(REPO / "plugins" / "pstack" / "skills", errors)
+    check_upstream_skills(catalog, workbench, pstack, errors)
     check_marketplaces(errors)
     if set(workbench) != set(catalog["skills"]):
         errors.append("Workbench skill folders and catalog entries differ")
@@ -161,7 +196,9 @@ def main():
         CATALOG.write_text(markdown, encoding="utf-8", newline="\n")
     elif not CATALOG.exists() or CATALOG.read_text(encoding="utf-8") != markdown:
         parser.exit(1, "Skill catalog is stale. Run python scripts/validate.py --write\n")
-    print(f"Validated {len(workbench)} Workbench and {len(pstack)} pstack skills.")
+    upstream_count = len(catalog.get("upstream_skills", {}))
+    print(f"Validated {len(workbench)} bundled Workbench skills, "
+          f"{upstream_count} upstream downloads, and {len(pstack)} pstack skills.")
 
 
 if __name__ == "__main__":

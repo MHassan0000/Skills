@@ -6,7 +6,7 @@
     {
       "name": "workbench",
       "source": "./plugins/workbench",
-      "description": "Engineering, design, product, growth, documentation, and knowledge skills."
+      "description": "Engineering, design, product, growth, documentation, knowledge, and media skills."
     },
     {
       "name": "pstack",

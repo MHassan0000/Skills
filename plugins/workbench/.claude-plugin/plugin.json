@@ -1,7 +1,7 @@
 {
   "name": "workbench",
-  "version": "1.0.0",
-  "description": "A curated library of engineering, design, product, growth, documentation, and knowledge skills.",
+  "version": "1.1.0",
+  "description": "A curated library of engineering, design, product, growth, documentation, knowledge, and media skills.",
   "author": { "name": "MHassan0000" },
   "icon": "./assets/icon.png",
   "homepage": "https://github.com/MHassan0000/Skills",

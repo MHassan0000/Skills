@@ -18,7 +18,8 @@
     "product": "Discovery, experimentation, prioritization, and operations",
     "growth": "Positioning, acquisition, conversion, and analytics",
     "docs": "Technical writing, changelogs, and communication",
-    "knowledge": "Project memory, research, and session handoffs"
+    "knowledge": "Project memory, research, and session handoffs",
+    "media": "Video direction, motion graphics, animation, and sound design"
   },
   "sources": {
     "pocock": {
@@ -71,6 +72,90 @@
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "license": "MIT",
       "license_revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
+    },
+    "take-one": {
+      "title": "Take One",
+      "url": "https://github.com/talsiach/take-one",
+      "license": "MIT"
+    },
+    "cook": {
+      "title": "Cook",
+      "url": "https://github.com/Leonxlnx/cook",
+      "license": "MIT"
+    },
+    "fontpool": {
+      "title": "Fontpool",
+      "url": "https://github.com/travisvaleri/fontpool",
+      "license": "MIT"
+    },
+    "reanimate": {
+      "title": "Reanimate",
+      "url": "https://github.com/NiazMorshed2007/reanimate",
+      "license": "MIT"
+    },
+    "charlie-motion": {
+      "title": "Charlie Hills",
+      "url": "https://github.com/charlie947/motion-graphics-skills",
+      "license": "MIT"
+    },
+    "barty-motion": {
+      "title": "Barty’s Motion Graphics",
+      "url": "https://github.com/Barty-Bart/motion-graphics",
+      "license": "MIT"
+    },
+    "agent-browser": {
+      "title": "Agent Browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "license": "Apache-2.0"
+    },
+    "taste": {
+      "title": "Taste Skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "license": "MIT"
+    },
+    "earshot": {
+      "title": "Earshot",
+      "url": "https://github.com/Leonxlnx/earshot",
+      "license": "MIT"
+    },
+    "video-director": {
+      "title": "Video Director",
+      "url": "https://github.com/win4r/video-director",
+      "license": "MIT"
+    },
+    "explainroo": {
+      "title": "Explainroo",
+      "url": "https://github.com/vincentsch/explainroo",
+      "license": "MIT"
+    },
+    "argo": {
+      "title": "Argo",
+      "url": "https://github.com/shreyaskarnik/argo",
+      "license": "MIT"
+    },
+    "rossark-motion": {
+      "title": "Rossark Motion",
+      "url": "https://github.com/rossark0/rossark-motion-skill",
+      "license": "MIT"
+    },
+    "agent-reach": {
+      "title": "Agent Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "license": "MIT"
+    },
+    "vercel-skills": {
+      "title": "Vercel Skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "license": "MIT"
+    },
+    "impeccable": {
+      "title": "Impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0"
+    },
+    "danny-why": {
+      "title": "Danny Why",
+      "url": "https://docs.google.com/document/d/1J5noNAPOKS-rdc-e7AZ_eP2V-ajVle4bf2T4KXdLYDI/edit"
     }
   },
   "starter": [
@@ -130,6 +215,18 @@
       "upstream_path": "skills/ads",
       "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
     },
+    "agent-browser": {
+      "group": "engineering",
+      "source": "agent-browser",
+      "upstream_path": "skills/agent-browser",
+      "upstream_revision": "d6336111ab1d60fc0db0dad31ab05731f973c47e"
+    },
+    "agent-reach": {
+      "group": "knowledge",
+      "source": "agent-reach",
+      "upstream_path": "agent_reach/skill",
+      "upstream_revision": "3bf3f00078d32d023b3ee150906e7cd006312e8a"
+    },
     "agile-product-owner": {
       "group": "product",
       "source": "claude-skills",
@@ -156,6 +253,12 @@
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/angular-developer/SKILL.md"
     },
+    "animated-chart": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/animated-chart",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
+    },
     "api-design": {
       "group": "engineering",
       "source": "ecc",
@@ -171,10 +274,22 @@
       "source": "open-design",
       "legacy_path": "Claude/nexu open design skills/skills/apple-hig/SKILL.md"
     },
+    "apple-launch-film": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/apple-launch-film",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
+    },
     "architecture-decision-records": {
       "group": "engineering",
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/architecture-decision-records/SKILL.md"
+    },
+    "argo-guide": {
+      "group": "media",
+      "source": "argo",
+      "upstream_path": "skills/argo-guide",
+      "upstream_revision": "5f715496522c4e682f4dc4aeffae5528e866ad5e"
     },
     "ask-matt": {
       "group": "engineering",
@@ -187,6 +302,12 @@
       "source": "marketing",
       "upstream_path": "skills/aso",
       "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
+    },
+    "brand-intake": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/brand-intake",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
     },
     "bun-runtime": {
       "group": "engineering",
@@ -273,6 +394,12 @@
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/contract-first/SKILL.md"
     },
+    "cook": {
+      "group": "design",
+      "source": "cook",
+      "upstream_path": "",
+      "upstream_revision": "b23cac6fd9439dfddcab61b14808e7bf72549b46"
+    },
     "copy-editing": {
       "group": "growth",
       "source": "marketing",
@@ -341,6 +468,12 @@
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/design-system/SKILL.md"
     },
+    "design-taste-frontend": {
+      "group": "design",
+      "source": "taste",
+      "upstream_path": "skills/taste-skill",
+      "upstream_revision": "952435f63acece7d2fcb4b4d3c1786c1c43603e0"
+    },
     "diagnosing-bugs": {
       "group": "engineering",
       "source": "pocock",
@@ -383,6 +516,13 @@
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/e2e-testing/SKILL.md"
     },
+    "earshot": {
+      "group": "media",
+      "source": "earshot",
+      "upstream_path": "skills/earshot",
+      "upstream_revision": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+      "description": "Create sound effects from text, analyze recordings, verify mixes, and build audio kits for games, interfaces, and films."
+    },
     "emails": {
       "group": "growth",
       "source": "marketing",
@@ -409,6 +549,30 @@
       "source": "claude-skills",
       "legacy_path": "Claude/claude-skills/product-team/skills/experiment-designer/SKILL.md"
     },
+    "explainer-default": {
+      "group": "media",
+      "source": "barty-motion",
+      "upstream_path": "skills/explainer-default",
+      "upstream_revision": "3d83d987d658601d8a1269eb691622bdcd427335"
+    },
+    "explainer-engaging": {
+      "group": "media",
+      "source": "barty-motion",
+      "upstream_path": "skills/explainer-engaging",
+      "upstream_revision": "3d83d987d658601d8a1269eb691622bdcd427335"
+    },
+    "explainer-high-energy": {
+      "group": "media",
+      "source": "barty-motion",
+      "upstream_path": "skills/explainer-high-energy",
+      "upstream_revision": "3d83d987d658601d8a1269eb691622bdcd427335"
+    },
+    "explainroo": {
+      "group": "media",
+      "source": "explainroo",
+      "upstream_path": "skills/explainroo",
+      "upstream_revision": "5dbd3af80c278d3646afd0da0a4e524032cf52d8"
+    },
     "fastapi-patterns": {
       "group": "engineering",
       "source": "ecc",
@@ -419,10 +583,22 @@
       "source": "claude-skills",
       "legacy_path": "Claude/claude-skills/engineering/skills/feature-flags-architect/SKILL.md"
     },
+    "find-skills": {
+      "group": "knowledge",
+      "source": "vercel-skills",
+      "upstream_path": "skills/find-skills",
+      "upstream_revision": "97dc068369c333513f644050f39315cb745d73d4"
+    },
     "flutter-dart-code-review": {
       "group": "engineering",
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/flutter-dart-code-review/SKILL.md"
+    },
+    "fontpool-typography": {
+      "group": "design",
+      "source": "fontpool",
+      "upstream_path": "",
+      "upstream_revision": "13f7860e1413dc4dc2e672589f9c2129dc6ca981"
     },
     "frontend-design": {
       "group": "design",
@@ -497,6 +673,12 @@
       "group": "engineering",
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/hexagonal-architecture/SKILL.md"
+    },
+    "impeccable": {
+      "group": "design",
+      "source": "impeccable",
+      "upstream_path": ".agents/skills/impeccable",
+      "upstream_revision": "637e3adaa1adc72a38bbb80c82e1f200f239ceec"
     },
     "impeccable-design-polish": {
       "group": "design",
@@ -588,10 +770,22 @@
       "upstream_path": "skills/launch",
       "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
     },
+    "launch-video": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/launch-video",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
+    },
     "llm-cost-optimizer": {
       "group": "engineering",
       "source": "claude-skills",
       "legacy_path": "Claude/claude-skills/engineering/llm-cost-optimizer/skills/llm-cost-optimizer/SKILL.md"
+    },
+    "loop-cover": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/loop-cover",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
     },
     "marketing-psychology": {
       "group": "growth",
@@ -609,15 +803,51 @@
       "source": "claude-skills",
       "legacy_path": "Claude/claude-skills/project-management/skills/meeting-analyzer/SKILL.md"
     },
+    "milestone-reveal": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/milestone-reveal",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
+    },
+    "model-showdown": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/model-showdown",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
+    },
     "monorepo-navigator": {
       "group": "engineering",
       "source": "claude-skills",
       "legacy_path": "Claude/claude-skills/engineering/skills/monorepo-navigator/SKILL.md"
     },
+    "motion-brief-writer": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/motion-brief-writer",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
+    },
+    "motion-broll": {
+      "group": "media",
+      "source": "barty-motion",
+      "upstream_path": "skills/motion-broll",
+      "upstream_revision": "3d83d987d658601d8a1269eb691622bdcd427335"
+    },
+    "motion-effects": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/motion-effects",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
+    },
     "motion-foundations": {
       "group": "design",
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/motion-foundations/SKILL.md"
+    },
+    "motion-prompt-writer": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/motion-prompt-writer",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
     },
     "mysql-patterns": {
       "group": "engineering",
@@ -629,6 +859,12 @@
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/nestjs-patterns/SKILL.md"
     },
+    "newsletter-promo": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/newsletter-promo",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
+    },
     "nextjs-turbopack": {
       "group": "engineering",
       "source": "ecc",
@@ -638,6 +874,12 @@
       "group": "engineering",
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/nuxt4-patterns/SKILL.md"
+    },
+    "object-separation": {
+      "group": "media",
+      "source": "barty-motion",
+      "upstream_path": "skills/object-separation",
+      "upstream_revision": "3d83d987d658601d8a1269eb691622bdcd427335"
     },
     "observability-designer": {
       "group": "engineering",
@@ -769,6 +1011,19 @@
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/react-native-patterns/SKILL.md"
     },
+    "real-sound": {
+      "group": "media",
+      "source": "earshot",
+      "upstream_path": "skills/real-sound",
+      "upstream_revision": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97"
+    },
+    "reanimate": {
+      "group": "media",
+      "source": "reanimate",
+      "upstream_path": "skills/reanimate",
+      "upstream_revision": "3f7a55a2986a84ca2173e86ee9127eefe31d046d",
+      "description": "Rebuild a reference clip as editable code using frame extraction, overlays, motion measurement, and side-by-side comparison."
+    },
     "receiving-code-review": {
       "group": "engineering",
       "source": "superpowers",
@@ -778,6 +1033,18 @@
       "group": "engineering",
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/redis-patterns/SKILL.md"
+    },
+    "reel-export": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/reel-export",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
+    },
+    "reference-to-motion": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/reference-to-motion",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
     },
     "referrals": {
       "group": "growth",
@@ -806,6 +1073,12 @@
       "group": "product",
       "source": "claude-skills",
       "legacy_path": "Claude/claude-skills/product-team/skills/roadmap-communicator/SKILL.md"
+    },
+    "rossark-motion-skill": {
+      "group": "media",
+      "source": "rossark-motion",
+      "upstream_path": "",
+      "upstream_revision": "a64ec1782915f14fd8c31ee08df1d2574d81b0d1"
     },
     "runbook-generator": {
       "group": "docs",
@@ -883,6 +1156,12 @@
       "upstream_path": "skills/social",
       "upstream_revision": "913b9028f33948979784d5fe012f604d42eb9b7c"
     },
+    "sound-effects": {
+      "group": "media",
+      "source": "barty-motion",
+      "upstream_path": "skills/sound-effects",
+      "upstream_revision": "3d83d987d658601d8a1269eb691622bdcd427335"
+    },
     "springboot-patterns": {
       "group": "engineering",
       "source": "ecc",
@@ -907,6 +1186,12 @@
       "group": "design",
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/swiftui-patterns/SKILL.md"
+    },
+    "take-one": {
+      "group": "media",
+      "source": "take-one",
+      "upstream_path": "",
+      "upstream_revision": "501b38e12119852efd52f7b66c2bb457f4bffe57"
     },
     "tdd": {
       "group": "engineering",
@@ -934,6 +1219,12 @@
       "group": "design",
       "source": "anthropic",
       "legacy_path": "Claude/Anthropic/theme-factory/SKILL.md"
+    },
+    "title-sequence-3d": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/title-sequence-3d",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
     },
     "to-questionnaire": {
       "group": "product",
@@ -979,10 +1270,22 @@
       "source": "superpowers",
       "legacy_path": "Claude/obra superpower skills/verification-before-completion/SKILL.md"
     },
+    "video-director": {
+      "group": "media",
+      "source": "video-director",
+      "upstream_path": "video-director",
+      "upstream_revision": "4ea7a14f5ef164587c39447387d270cd56a5c88b"
+    },
     "vite-patterns": {
       "group": "engineering",
       "source": "ecc",
       "legacy_path": "Claude/Affaan skills repo/skills/vite-patterns/SKILL.md"
+    },
+    "vox-explainer": {
+      "group": "media",
+      "source": "charlie-motion",
+      "upstream_path": "skills/vox-explainer",
+      "upstream_revision": "229022ebca76972e119e36ada23a1648d51665ab"
     },
     "vue-patterns": {
       "group": "engineering",
@@ -1027,6 +1330,96 @@
       "source": "pocock",
       "upstream_path": "skills/productivity/writing-for-agents",
       "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    }
+  },
+  "upstream_skills": {
+    "acid-lab": {
+      "group": "media",
+      "source": "danny-why",
+      "description": "Create terminal-inspired tech explainers with wireframes, glitch effects, and bold figures.",
+      "download_url": "https://drive.usercontent.google.com/download?id=1r_-XMoK_9v4mUsJfQVHwiWPMRxNsMa8r&export=download&confirm=t",
+      "archive_sha256": "b824697692521a515242565056f1e31c4ff744f4ac7914a77ae5d2648fa65b15",
+      "skill_sha256": "8a3b1fdb5dd1c00a7b059d6d5a9ffe667680836e7137b6f14f3f7eda1a78592d"
+    },
+    "anime-impact": {
+      "group": "media",
+      "source": "danny-why",
+      "description": "Build manga-inspired videos with speed lines, punchy titles, character shots, and rankings.",
+      "download_url": "https://drive.usercontent.google.com/download?id=1tnJCgfhkRsSRAvF9Xx8geraHI3_Kn_KP&export=download&confirm=t",
+      "archive_sha256": "dba9fcddd85c7b3da50f61e3859a2b00784373da3a7323dd973bb419485ebeb4",
+      "skill_sha256": "5d5d7de81d9c465c5ad9b623f3e9c1ee236ebf52dc9a0a393d53fff97689ecbf"
+    },
+    "case-file-3d": {
+      "group": "media",
+      "source": "danny-why",
+      "description": "Stage a 3D detective case file with turning pages, photographic evidence, annotations, and props.",
+      "download_url": "https://drive.usercontent.google.com/download?id=1eYBzubEwkaabXMqLwxjBSfE-uMEMoSzi&export=download&confirm=t",
+      "archive_sha256": "444340109baed14c0bdc5ad933ee6bf7d9ab07eebf3b4323b88dc20439aaae83",
+      "skill_sha256": "bcd74bda3f7b2a91803b76759eb736d0529354fa4a06884138e8b5b98ff59575"
+    },
+    "cutout-comedy": {
+      "group": "media",
+      "source": "danny-why",
+      "description": "Make paper-cutout characters and stop-motion-style titles for comedy and commentary.",
+      "download_url": "https://drive.usercontent.google.com/download?id=18oqfz76FbYio_esI0slfQxLpDhV-dRls&export=download&confirm=t",
+      "archive_sha256": "ed91aae8995e4b738deca30abf31df8621252bad7f381e0c9da56f57f4f44545",
+      "skill_sha256": "373ab4852273b6db2c7f79e6e99396282255e16b06994b9d1319beccffe6d463"
+    },
+    "deep-space": {
+      "group": "media",
+      "source": "danny-why",
+      "description": "Make space and science explainers with planets, glowing orbits, starfields, and fact cards.",
+      "download_url": "https://drive.usercontent.google.com/download?id=1kjIlqxQHxkqf3USockAkEYS8BDqyNRqn&export=download&confirm=t",
+      "archive_sha256": "36ee846a98d80203a92ceab8d1d86eca503042def5183362ac62f8e5da620e22",
+      "skill_sha256": "1de66b2f1df67d3b5ef5a775349840df3b6924106582ca9416c9b16ee88048c8"
+    },
+    "fantasy-realm-3d": {
+      "group": "media",
+      "source": "danny-why",
+      "description": "Build stylized fantasy scenes with floating islands, game overlays, and animated quests.",
+      "download_url": "https://drive.usercontent.google.com/download?id=1I5Q95mOFfrC4X6-g5MUWqrs2uhWR7Ouy&export=download&confirm=t",
+      "archive_sha256": "ffc4bdbeb626aac2b58b0a1a4483cd652d2139955e6ce51da5add21265b776b2",
+      "skill_sha256": "13267f1b4c7afe2bbe831db39027da9cf0ae4a93fadd674bd3546db77c30ef24"
+    },
+    "iso-world": {
+      "group": "media",
+      "source": "danny-why",
+      "description": "Explain a system through isometric buildings, roads, vehicles, and growing data visualizations.",
+      "download_url": "https://drive.usercontent.google.com/download?id=19pZ3BeRJBB4x2j42NZ2heSSiPXRkuS2F&export=download&confirm=t",
+      "archive_sha256": "97271d0a9a4c3d7d2adca324047cca077a5319728d6d9e02a6cf38c492372cbc",
+      "skill_sha256": "011a470ac2af041b1e65ba5692abb7896b57f4f3a6f26fa1691bbc505bf001bf"
+    },
+    "paper-desk": {
+      "group": "media",
+      "source": "danny-why",
+      "description": "Build top-down desk explainers with textured paper, handwriting, highlights, and pencil charts.",
+      "download_url": "https://drive.usercontent.google.com/download?id=1lrPI-Kpjikfh6Rmfvgq5x04dBM4lg49E&export=download&confirm=t",
+      "archive_sha256": "862d676379cfd153a528d9a654e3e06d69c2f7c39eeeacf194832b01cd9b432c",
+      "skill_sha256": "60d047b3c27a69f414d8f3d835c328a84a4e84e19ba2cc19b20ae28e462cb7cf"
+    },
+    "stickman": {
+      "group": "media",
+      "source": "danny-why",
+      "description": "Animate hand-drawn stick figures, marker typography, charts, and camera moves for an explainer.",
+      "download_url": "https://drive.usercontent.google.com/download?id=1X0GHXhIOoQvt8gEjg9oHtcW-_lgABaet&export=download&confirm=t",
+      "archive_sha256": "e8950a64cf9cc61778e7f802284735f8bdbf78625db4ec7cd73f5ea2471c678d",
+      "skill_sha256": "26845b17ac3f9e65af3975423e57009e4ea689b25bc75193616314956ab89032"
+    },
+    "vhs-retro": {
+      "group": "media",
+      "source": "danny-why",
+      "description": "Use a VHS-era look with neon typography, tape noise, playback overlays, and rewind effects.",
+      "download_url": "https://drive.usercontent.google.com/download?id=1gi1yVCvryQn8Vhkfb3egRi7_xlTld8gg&export=download&confirm=t",
+      "archive_sha256": "c4d891cb5f29e25b266a9a988b0cf9d6f1cba4f0c7827ad60a13d1953808d34d",
+      "skill_sha256": "fe0a78e85307f4d49dc3f260023e6acd1cc69e77059b5c4771f29cde15091cdb"
+    },
+    "war-room": {
+      "group": "media",
+      "source": "danny-why",
+      "description": "Animate maps, historical campaign movements, timelines, and documentary chapter cards.",
+      "download_url": "https://drive.usercontent.google.com/download?id=1St436F_6fSasHnEm0xF6QvciF02KqeJY&export=download&confirm=t",
+      "archive_sha256": "f11ab9c5438b19e7d7318fa51979ae26e427761b918b1616e9bef7416221f300",
+      "skill_sha256": "c77a5d1c1ad8f621c4196e064b0b87ef537d0f71c90e210d336c6f6fc73d42b9"
     }
   }
 }

@@ -19,3 +19,7 @@ Redistributed skills keep their individual license files and notices. For legacy
 | [Agent Browser](https://github.com/vercel-labs/agent-browser) and [Impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0. |
 | [Agent Reach](https://github.com/Panniantong/Agent-Reach) and [Vercel Skills](https://github.com/vercel-labs/skills) | MIT. Includes an English Agent Reach adaptation and a project-aware Find Skills adaptation. |
 | [Danny Why’s editing styles](https://docs.google.com/document/d/1J5noNAPOKS-rdc-e7AZ_eP2V-ajVle4bf2T4KXdLYDI/edit) | The installer retrieves the author’s 11 original archives and verifies their checksums. |
+| [caveman](https://github.com/JuliusBrussee/caveman/tree/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman) | Apache-2.0. |
+| [ponytail](https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail) | MIT. |
+| [planning-with-files](https://github.com/othmanadi/planning-with-files/tree/5ccd672eb06a2cfd339b477bbf65803029127c42/.codex/skills/planning-with-files) | MIT. |
+| [find-docs](https://github.com/mixelpixx/Google-Search-MCP-Server/tree/bfa234f6282e9b1bb641a859e9dfe059d75a06e3/skills/find-docs) | MIT. |

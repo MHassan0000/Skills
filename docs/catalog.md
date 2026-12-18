@@ -1,10 +1,10 @@
 # Skill catalog
 
-**209 bundled Workbench skills** · **11 upstream downloads** · **60 pstack skills** · [gstack](native-stacks.md)
+**213 bundled Workbench skills** · **11 upstream downloads** · **60 pstack skills** · [gstack](native-stacks.md)
 
 Install a group or a specific skill with the [Workbench installer](../README.md#install-selected-skills).
 
-[Engineering (89)](#engineering) · [Design (28)](#design) · [Product (17)](#product) · [Growth (25)](#growth) · [Docs (6)](#docs) · [Knowledge (15)](#knowledge) · [Media (40)](#media)
+[Engineering (90)](#engineering) · [Design (28)](#design) · [Product (17)](#product) · [Growth (25)](#growth) · [Docs (8)](#docs) · [Knowledge (16)](#knowledge) · [Media (40)](#media)
 
 ## Engineering
 
@@ -67,6 +67,7 @@ Architecture, implementation, testing, and operations.
 | [nuxt4-patterns](../plugins/workbench/skills/nuxt4-patterns/SKILL.md) | Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFetch and useAsyncData. | [ECC](https://github.com/affaan-m/ECC) |
 | [observability-designer](../plugins/workbench/skills/observability-designer/SKILL.md) | Design production-ready observability strategies combining metrics, logs, and traces. Includes SLI/SLO design, golden-signals monitoring, alert optimization. Use when adding… | [Claude Skills](https://github.com/alirezarezvani/claude-skills) |
 | [performance-profiler](../plugins/workbench/skills/performance-profiler/SKILL.md) | Systematic performance profiling for Node.js, Python, and Go applications. Identifies CPU, memory, and I/O bottlenecks, generates flamegraphs, analyzes bundle sizes, optimizes… | [Claude Skills](https://github.com/alirezarezvani/claude-skills) |
+| [ponytail](../plugins/workbench/skills/ponytail/SKILL.md) | Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring,… | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail) |
 | [postgres-patterns](../plugins/workbench/skills/postgres-patterns/SKILL.md) | PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices. | [ECC](https://github.com/affaan-m/ECC) |
 | [pr](../plugins/workbench/skills/pr/SKILL.md) | Use when writing a PR body. | [Matt Pocock](https://github.com/mattpocock/skills/tree/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/pr) |
 | [prisma-patterns](../plugins/workbench/skills/prisma-patterns/SKILL.md) | Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critical traps like updateMany returning count not records,… | [ECC](https://github.com/affaan-m/ECC) |
@@ -199,7 +200,9 @@ Technical writing, changelogs, and communication.
 
 | Skill | Use it for | Source |
 | --- | --- | --- |
+| [caveman](../plugins/workbench/skills/caveman/SKILL.md) | Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, "caveman mode", "talk like caveman", "be brief", "less tokens". Stays on until "stop… | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/tree/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman) |
 | [changelog-generator](../plugins/workbench/skills/changelog-generator/SKILL.md) | Produce consistent, auditable release notes from Conventional Commits. Separates commit parsing, semantic-bump logic, and changelog rendering for automated releases with… | [Claude Skills](https://github.com/alirezarezvani/claude-skills) |
+| [find-docs](../plugins/workbench/skills/find-docs/SKILL.md) | Find official documentation, API references, and technical guides for technologies, libraries, or tools | [mixelpixx/Google-Search-MCP-Server](https://github.com/mixelpixx/Google-Search-MCP-Server/tree/bfa234f6282e9b1bb641a859e9dfe059d75a06e3/skills/find-docs) |
 | [internal-comms](../plugins/workbench/skills/internal-comms/SKILL.md) | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write… | [Anthropic](https://github.com/anthropics/skills) |
 | [meeting-analyzer](../plugins/workbench/skills/meeting-analyzer/SKILL.md) | Analyzes meeting transcripts and recordings to surface behavioral patterns, communication anti-patterns, and actionable coaching feedback. Use this skill whenever the user… | [Claude Skills](https://github.com/alirezarezvani/claude-skills) |
 | [runbook-generator](../plugins/workbench/skills/runbook-generator/SKILL.md) | Generate operational runbooks from a service name — deployment, incident response, maintenance, and rollback workflows. Templated structure customizable per environment. Use… | [Claude Skills](https://github.com/alirezarezvani/claude-skills) |
@@ -224,6 +227,7 @@ Project memory, research, and session handoffs.
 | [obsidian-cli](../plugins/workbench/skills/obsidian-cli/SKILL.md) | Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme development with… | [Obsidian](https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian/skills/obsidian-cli) |
 | [obsidian-markdown](../plugins/workbench/skills/obsidian-markdown/SKILL.md) | Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or… | [Obsidian](https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian/skills/obsidian-markdown) |
 | [obsidian-project-memory](../plugins/workbench/skills/obsidian-project-memory/SKILL.md) | Capture durable project decisions, ingest sources, or answer questions from an existing Obsidian or Markdown project wiki. Use when the user asks to set up a project wiki,… | [Skills Workbench](https://github.com/MHassan0000/Skills) |
+| [planning-with-files](../plugins/workbench/skills/planning-with-files/SKILL.md) | Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context.… | [othmanadi/planning-with-files](https://github.com/othmanadi/planning-with-files/tree/5ccd672eb06a2cfd339b477bbf65803029127c42/.codex/skills/planning-with-files) |
 | [research](../plugins/workbench/skills/research/SKILL.md) | Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts… | [Matt Pocock](https://github.com/mattpocock/skills/tree/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/research) |
 | [teach](../plugins/workbench/skills/teach/SKILL.md) | Teach the user a new skill or concept, within this workspace. | [Matt Pocock](https://github.com/mattpocock/skills/tree/4cf254eb8ad1036500595515332f8b3030c25cce/skills/productivity/teach) |
 | [weekly-review](../plugins/workbench/skills/weekly-review/SKILL.md) | Use when someone wants to run a weekly review, close open loops, audit stalled projects and commitments, get their system back to trusted, restart a lapsed review habit, or… | [Claude Skills](https://github.com/alirezarezvani/claude-skills) |

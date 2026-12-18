@@ -156,6 +156,26 @@
     "danny-why": {
       "title": "Danny Why",
       "url": "https://docs.google.com/document/d/1J5noNAPOKS-rdc-e7AZ_eP2V-ajVle4bf2T4KXdLYDI/edit"
+    },
+    "caveman": {
+      "title": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "license": "Apache-2.0"
+    },
+    "ponytail": {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "license": "MIT"
+    },
+    "planning-with-files": {
+      "title": "othmanadi/planning-with-files",
+      "url": "https://github.com/othmanadi/planning-with-files",
+      "license": "MIT"
+    },
+    "find-docs": {
+      "title": "mixelpixx/Google-Search-MCP-Server",
+      "url": "https://github.com/mixelpixx/Google-Search-MCP-Server",
+      "license": "MIT"
     }
   },
   "starter": [
@@ -1330,6 +1350,30 @@
       "source": "pocock",
       "upstream_path": "skills/productivity/writing-for-agents",
       "upstream_revision": "4cf254eb8ad1036500595515332f8b3030c25cce"
+    },
+    "caveman": {
+      "group": "docs",
+      "source": "caveman",
+      "upstream_revision": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "upstream_path": "skills/caveman"
+    },
+    "ponytail": {
+      "group": "engineering",
+      "source": "ponytail",
+      "upstream_revision": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "upstream_path": "skills/ponytail"
+    },
+    "planning-with-files": {
+      "group": "knowledge",
+      "source": "planning-with-files",
+      "upstream_revision": "5ccd672eb06a2cfd339b477bbf65803029127c42",
+      "upstream_path": ".codex/skills/planning-with-files"
+    },
+    "find-docs": {
+      "group": "docs",
+      "source": "find-docs",
+      "upstream_revision": "bfa234f6282e9b1bb641a859e9dfe059d75a06e3",
+      "upstream_path": "skills/find-docs"
     }
   },
   "upstream_skills": {
